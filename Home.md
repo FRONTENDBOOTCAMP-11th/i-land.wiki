@@ -6,7 +6,7 @@
 ## 프로젝트 구성원
 | [안지훈(Ahnzi)](https://github.com/ahnzi91) | [강지훈()]() | [지승현()]() | [윤영채()]() |
 |:---:|:---:|:---:|:---:|
-| ![안지훈의 프로필 사진](https://avatars.githubusercontent.com/u/71176945?v=4) | ![강지훈의 프로필 사진](https://avatars.githubusercontent.com/u/71061236?v=4) | ![지승현의 프로필 사진](https://avatars.githubusercontent.com/u/72919631?v=4) | ![윤영채의 프로필 사진](https://avatars.githubusercontent.com/u/72919631?v=4) |
+| ![안지훈의 프로필 사진](https://avatars.githubusercontent.com/u/42331481?v=4) | ![강지훈의 프로필 사진]() | ![지승현의 프로필 사진]() | ![윤영채의 프로필 사진]() |
 
 ## 데일리 스크럼
 ### 2024.12.20일
