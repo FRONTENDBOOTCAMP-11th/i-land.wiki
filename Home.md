@@ -8,5 +8,9 @@
 |:---:|:---:|:---:|:---:|
 | ![안지훈의 프로필 사진](https://avatars.githubusercontent.com/u/42331481?v=4) | ![강지훈의 프로필 사진]() | ![지승현의 프로필 사진]() | ![윤영채의 프로필 사진]() |
 
+| [안지훈(Ahnzi)](https://github.com/ahnzi91) | [강지훈]() | [지승현]() | [윤영채]() |
+|:---:|:---:|:---:|:---:|
+| <img src="https://avatars.githubusercontent.com/u/42331481?v=4" alt="안지훈의 프로필 사진" width="100"> | <img src="" alt="강지훈의 프로필 사진" width="100"> | <img src="" alt="지승현의 프로필 사진" width="100"> | <img src="" alt="윤영채의 프로필 사진" width="100"> |
+
 ## 데일리 스크럼
 ### 2024.12.20일
