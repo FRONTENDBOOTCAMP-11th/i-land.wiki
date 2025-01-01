@@ -1,4 +1,5 @@
-Front-End BootCamp 11기 8조 강사팀 나의키 프로젝트에 오신걸 환영합니다.
+🦁 멋쟁이사자처럼 프론트엔드 부트캠프 12기 6조 아이에프 팀의 굿즈 스토어(I-Land) 프로젝트 Wiki 페이지에 오신걸 환영합니다. 🦁
+
 ## 프로젝트 구성원
 ### 안지훈
 ![무지](https://i.namu.wiki/i/pdMrui2AsyKHVwxjn6u7Rp-BVAQd7oljaobvnnV_AAIxt-2laCBx6WWfpCx72CJ5MU6XJgw7dWgNgnVFibAi7GD5-CymiITFOuV2mRvP3ld9pINxtNoUQGG9T-YQEZfFbR2XmgUodrrVsQ-a1UHV1A.webp)
