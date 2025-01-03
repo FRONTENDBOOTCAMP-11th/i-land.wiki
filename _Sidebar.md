@@ -12,9 +12,9 @@
 
 ## [Team](https://github.com/FRONTENDBOOTCAMP-11th/i-land/wiki/Team)
 
-- [문화]()
-- [컨벤션]()
-- [스터디]()
+- [문화](https://github.com/FRONTENDBOOTCAMP-11th/i-land/wiki/Team#%EB%AC%B8%ED%99%94)
+- [컨벤션](https://github.com/FRONTENDBOOTCAMP-11th/i-land/wiki/Team#%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [스터디](https://github.com/FRONTENDBOOTCAMP-11th/i-land/wiki/Team#%EC%8A%A4%ED%84%B0%EB%94%94)
 
 ## Meeting
 
