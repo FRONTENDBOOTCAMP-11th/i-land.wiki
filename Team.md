@@ -79,5 +79,11 @@ Gitmoji를 사용하여 커밋 메세지 형식을 통일합니다.
 - 형식 : `♻️refactor: 코드 리팩토링 커밋 메세지`
 - 예시 : `git commit -m "♻️refactor: 코드 리팩토링 커밋 메세지"`
 
+### 🎋 Git Branch
+
+Git Branch 이름 형식을 통일합니다.
+
+- 형식 : `개발작업유형/이슈번호-개발내용함축/담당자 성 영문`
+- 예시 : `feature/1-login-markup/ahn`, `bugfix/10-product-create-fail/ahn`
 
 ## 스터디
