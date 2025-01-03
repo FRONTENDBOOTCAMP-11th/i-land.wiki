@@ -87,3 +87,12 @@ Git Branch 이름 형식을 통일합니다.
 - 예시 : `feature/1-login-markup/ahn`, `bugfix/10-product-create-fail/ahn`
 
 ## 스터디
+
+<details>
+  <summary>2025-01-02</summary>
+  <li>Axios</li>
+</details>
+<details>
+  <summary>2025-01-03</summary>
+  <li>React Props, State</li>
+</details>
