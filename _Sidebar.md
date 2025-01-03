@@ -19,7 +19,9 @@
 ## Meeting
 
 <details>
-<summary>📢 데일리 스크럼 - 12월</summary>
+<summary>📢 데일리 스크럼</summary>
+
+### 2024년 12월
 
 - [2024-12-31 화요일](https://github.com/FRONTENDBOOTCAMP-11th/i-land/wiki/2024%EB%85%84-12%EC%9B%94-31%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 </details>
