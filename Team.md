@@ -42,7 +42,7 @@ Gitmoji를 사용하여 커밋 메세지 형식을 통일합니다.
 - 이모지 : 👔
 - 태그 : enhancement
 - 형식 : `👔enhancement: 기능 개선 커밋 메시지`
-- 예시 : `git commit -m "✨feat: 기능 개선 커밋 메세지 작성"`
+- 예시 : `git commit -m "👔 enhancement: 기능 개선 커밋 메세지 작성"`
 
 **💄 스타일링**
 - 설명 : 코드 동작에 영향을 미치지 않는 CSS 또는 UI 스타일 변경이나 코드 형식을 수정했을 때 사용합니다.
