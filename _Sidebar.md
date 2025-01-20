@@ -2,6 +2,8 @@
 
 - [I-Land](https://github.com/FRONTENDBOOTCAMP-11th/i-land/wiki#i-land)
 - [프로젝트 구성원](https://github.com/FRONTENDBOOTCAMP-11th/i-land/wiki#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%84%B1%EC%9B%90)
+- [역할 분담](https://github.com/FRONTENDBOOTCAMP-11th/i-land/wiki/2025%EB%85%84-01%EC%9B%94-17%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
+- [참고 자료](https://github.com/FRONTENDBOOTCAMP-11th/i-land/wiki/2025%EB%85%84-01%EC%9B%94-17%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%9A%8C%EC%9D%98)
 - [데일리 스크럼](https://github.com/FRONTENDBOOTCAMP-11th/i-land/wiki#%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## [About](https://github.com/FRONTENDBOOTCAMP-11th/i-land/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
