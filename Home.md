@@ -6,7 +6,7 @@ I-Land는 고객들이 좋아하는 굿즈를 쉽고 편리하게 구매할 수 
 
 |                               [안지훈(Ahnzi)](https://github.com/ahnzi91)                               |       [강지훈](https://github.com/okang1014)        |                     [지승현](https://github.com/shakethecarrot12)                      |                     [윤영채]()                      |
 | :-----------------------------------------------------------------------------------------------------: | :-------------------------------------------------: | :-------------------------------------------------: | :-------------------------------------------------: |
-| <img src="https://avatars.githubusercontent.com/u/42331481?v=4" alt="안지훈의 프로필 사진" width="200"> | <img src="https://github.com/user-attachments/assets/0cf0fcee-f7db-4bf1-b355-b20d4071c016" alt="강지훈의 프로필 사진" width="200"> | <img src="" alt="지승현의 프로필 사진" width="200"> | <img src="" alt="윤영채의 프로필 사진" width="200"> |
+| <img src="https://avatars.githubusercontent.com/u/42331481?v=4" alt="안지훈의 프로필 사진" width="200"> | <img src="https://github.com/user-attachments/assets/0cf0fcee-f7db-4bf1-b355-b20d4071c016" alt="강지훈의 프로필 사진" width="200"> | <img src="https://avatars.githubusercontent.com/u/176879413?v=4" alt="지승현의 프로필 사진" width="200"> | <img src="" alt="윤영채의 프로필 사진" width="200"> |
 
 ## 역할 분담
 
